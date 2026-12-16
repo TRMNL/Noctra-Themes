@@ -1,0 +1,59 @@
+{
+  "name": "Noctra themes",
+  "themes": [
+    {
+      "id": "abyss",
+      "name": "Abyss",
+      "author": "Noctra",
+      "description": "Deep-sea navy with a cyan glow. Dark only.",
+      "version": "1.0.0",
+      "file": "themes/abyss.json",
+      "sha256": "75ec7bc1d526a533c714600e4ea9a9ac2fcbad2197dc6a6c1e173b13a9fe8e3e",
+      "preview": [
+        "#3DD8E0",
+        "#070C17",
+        "#111A2C"
+      ]
+    },
+    {
+      "id": "ember",
+      "name": "Ember",
+      "author": "Noctra",
+      "description": "Ink black and a hot vermilion accent, like a sunset over a sumi-e page. The light palette is warm paper.",
+      "version": "1.1.0",
+      "file": "themes/ember.json",
+      "sha256": "276f58ee7ea9d77836461ec49df7538ba94ac953bc4f795eddb920ceeffd0f8f",
+      "preview": [
+        "#F4572D",
+        "#111113",
+        "#1B1B1E"
+      ]
+    },
+    {
+      "id": "paper",
+      "name": "Paper",
+      "author": "Noctra",
+      "description": "Black ink on white paper. Pure monochrome, easy on e-ink style eyes.",
+      "version": "1.0.0",
+      "file": "themes/paper.json",
+      "sha256": "230a0518d68ba631b5371f10b5244d8f74ed4e04ee0b567e4b39b171c18d0ea7",
+      "preview": [
+        "#F2F2F2",
+        "#000000"
+      ]
+    },
+    {
+      "id": "sakura",
+      "name": "Sakura",
+      "author": "Noctra",
+      "description": "Soft blossom pink on cream, with a plum night mode.",
+      "version": "1.0.0",
+      "file": "themes/sakura.json",
+      "sha256": "02ecd5bf21218f5b1e1e109230d9230e126b8ca3c7fef41b804970da4fafa107",
+      "preview": [
+        "#FFB1C6",
+        "#1A1114"
+      ]
+    }
+  ]
+}
