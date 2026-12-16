@@ -43,7 +43,23 @@ To check locally: `python tools/build_index.py --check`.
 | `version` | yes | `MAJOR.MINOR.PATCH`. Raise it when you change the theme so people get the update. |
 | `author`, `description` | no | Shown in the theme store. |
 | `corner_radius` | no | Roundness of cards and covers in dp, 0-32. Default 14. |
+| `layout` | no | Which version of each screen the theme uses, see below. Leave it out for the standard look. |
 | `dark`, `light` | at least one | A palette. A theme with only one is always shown that way. |
+
+### Layout
+
+A theme can change how screens are laid out, not just their colors:
+
+```json
+"layout": { "library": "spotlight", "details": "banner" }
+```
+
+| Key | `classic` (default) | Other choice |
+|---|---|---|
+| `library` | Plain grid of your series. | `spotlight`: a big "Continue reading" card with the cover art above the grid. |
+| `details` | Small cover beside the title. | `banner`: full-width cover art behind the title. |
+
+Ember uses both; every other theme here keeps the standard layout.
 
 ### Colors
 

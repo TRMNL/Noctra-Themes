@@ -29,7 +29,8 @@ COLOR_ROLES = {
     "outline", "outline_variant", "error", "on_error",
 }
 REQUIRED_ROLES = ("primary", "background")
-FIELDS = {"id", "name", "author", "version", "description", "corner_radius", "dark", "light"}
+FIELDS = {"id", "name", "author", "version", "description", "corner_radius", "layout", "dark", "light"}
+LAYOUTS = {"library": ("classic", "spotlight"), "details": ("classic", "banner")}
 ID = re.compile(r"^[a-z0-9-]{1,40}$")
 VERSION = re.compile(r"^\d+\.\d+\.\d+(-[0-9A-Za-z.-]+)?$")
 HEX = re.compile(r"^#([0-9a-fA-F]{6}|[0-9a-fA-F]{8})$")
@@ -56,6 +57,15 @@ def check(path: Path) -> list[str]:
         errors.append("name must be 1-40 characters")
     if not VERSION.match(theme["version"]):
         errors.append(f'version "{theme["version"]}" is not semantic (e.g. 1.0.0)')
+    layout = theme.get("layout", {})
+    if not isinstance(layout, dict):
+        errors.append('layout must be an object, e.g. {"library": "spotlight"}')
+    else:
+        for key, value in layout.items():
+            if key not in LAYOUTS:
+                errors.append(f'unknown layout "{key}" (use "library" or "details")')
+            elif value not in LAYOUTS[key]:
+                errors.append(f'layout.{key} must be "{LAYOUTS[key][0]}" or "{LAYOUTS[key][1]}"')
     radius = theme.get("corner_radius")
     if radius is not None and (not isinstance(radius, int) or not 0 <= radius <= 32):
         errors.append("corner_radius must be a whole number from 0 to 32")
