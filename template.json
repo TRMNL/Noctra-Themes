@@ -1,0 +1,16 @@
+{
+  "id": "my-theme",
+  "name": "My Theme",
+  "author": "Your name",
+  "version": "1.0.0",
+  "description": "One sentence about the look.",
+  "corner_radius": 12,
+  "dark": {
+    "primary": "#F4572D",
+    "background": "#111113"
+  },
+  "light": {
+    "primary": "#D4431B",
+    "background": "#F5F0E8"
+  }
+}
