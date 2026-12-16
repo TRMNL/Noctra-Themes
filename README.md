@@ -71,6 +71,6 @@ Tip: keep enough contrast between text and its background (aim for 4.5:1).
 `tools/build_index.py` checks every file in `themes/` and builds `dist/`
 (the files plus an `index.json` with checksums). On every push to `main` the
 workflow publishes `dist/` to the `repo` branch, which the app reads from
-`https://raw.githubusercontent.com/TRMNL/NoctraThemes/repo/index.json`.
+`https://raw.githubusercontent.com/TRMNL/Noctra-Themes/repo/index.json`.
 Anyone can host their own theme repository the same way and add it in the app
 under **Theme → ⋮ → Repositories**.

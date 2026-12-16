@@ -1,6 +1,6 @@
 # Checks every theme, then (on main) publishes the repository to the `repo`
 # branch. Noctra installs themes from:
-#   https://raw.githubusercontent.com/TRMNL/NoctraThemes/repo/index.json
+#   https://raw.githubusercontent.com/TRMNL/Noctra-Themes/repo/index.json
 name: Themes
 
 on:
